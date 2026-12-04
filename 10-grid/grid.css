@@ -1,0 +1,31 @@
+.g { display: grid; gap: 0.5rem; }
+.g > div { background: rgb(61 255 143 / 0.12); border: 1px solid var(--green); padding: 0.5rem; text-align: center; }
+
+.explicit { grid-template-columns: 8rem 1fr 2fr; }
+
+.implicit { grid-template-columns: repeat(3, 1fr); grid-template-rows: 4rem; grid-auto-rows: 2.5rem; }
+
+.lines { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 3rem; }
+.lines .a { grid-column: 1 / 3; }
+.lines .b { grid-column: 3 / -1; }
+.lines .c { grid-row: 2 / 4; }
+
+.areas {
+  grid-template-columns: 10rem 1fr;
+  grid-template-rows: auto 7rem auto;
+  grid-template-areas:
+    "header  header"
+    "sidebar main"
+    "footer  footer";
+}
+.hd { grid-area: header; }
+.sb { grid-area: sidebar; }
+.mn { grid-area: main; }
+.ft { grid-area: footer; }
+
+.autofit { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+
+.cards { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+.cards article { display: flex; flex-direction: column; border: 1px solid var(--line); padding: 1rem; }
+.cards h3 { margin: 0; }
+.cards a { margin-top: auto; }   /* pushes the link to the bottom of every card */

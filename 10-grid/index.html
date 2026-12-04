@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10. Grid</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>10. Grid</h1>
+  <p>Flexbox lays things out along one line at a time. Grid lays them out in rows and columns together. These six small grids cover the five Grid lessons. The numbered boxes are the grid items.</p>
+
+  <h2>Explicit tracks: you say how many and how big</h2>
+  <div class="demo"><div class="g explicit"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div></div></div>
+  <p class="note"><code>grid-template-columns: 8rem 1fr 2fr</code>. One fixed column, then the rest shared one part to two.</p>
+
+  <h2>Implicit tracks: the grid makes more when it runs out</h2>
+  <div class="demo"><div class="g implicit"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div></div></div>
+  <p class="note">Only one 4rem row is defined. Items 4 to 7 land in rows the grid created itself, sized by <code>grid-auto-rows: 2.5rem</code>.</p>
+
+  <h2>Placing items by line number</h2>
+  <div class="demo"><div class="g lines"><div class="a">1 / 3</div><div class="b">3 / -1</div><div class="c">rows 2 / 4</div><div class="d">4</div><div class="e">5</div></div></div>
+  <p class="note">Four columns have five lines. <code>grid-column: 3 / -1</code> runs from line 3 to the last line.</p>
+
+  <h2>Named areas</h2>
+  <div class="demo"><div class="g areas"><div class="hd">header</div><div class="sb">sidebar</div><div class="mn">main</div><div class="ft">footer</div></div></div>
+  <p class="note"><code>grid-template-areas</code> draws the layout as text. Each item only says which name it is.</p>
+
+  <h2>repeat, minmax and auto-fit: responsive with no media query</h2>
+  <div class="demo"><div class="g autofit"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div></div></div>
+  <p class="note"><code>repeat(auto-fit, minmax(9rem, 1fr))</code>. As many columns as fit at 9rem or wider, sharing the spare space. Resize the window and the column count changes.</p>
+
+  <h2>Flexbox and Grid together</h2>
+  <div class="demo"><div class="g cards">
+    <article><h3>Grid outside</h3><p>The three cards are grid items.</p><a href="#top">More</a></article>
+    <article><h3>Flex inside</h3><p>Each card is a flex column, so a card with a longer paragraph than its neighbours still has its link on the same line as theirs.</p><a href="#top">More</a></article>
+    <article><h3>Both</h3><p>Grid for the page, flex for the parts.</p><a href="#top">More</a></article>
+  </div></div>
+
+  <p><a href="grid-garden.md">grid-garden.md</a> has the answers to Grid Garden levels 1 to 28.</p>
+</main>
+</body>
+</html>

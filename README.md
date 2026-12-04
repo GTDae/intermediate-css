@@ -14,6 +14,7 @@ My lesson builds for the **Intermediate CSS Concepts** section of [The Odin Proj
 | 8 | Custom Properties | `08-custom-properties` | A dark, light and follow-my-system theme switch |
 | 9 | Browser Compatibility | `09-compatibility` | `@supports` checks and progressive enhancement |
 | 10 | Frameworks and Preprocessors | none | Reading only, notes below |
+| Grid section | Introduction to Grid to Using Flexbox and Grid | `10-grid` | Explicit and implicit tracks, line placement, named areas, auto-fit with minmax, grid with flex inside, and Grid Garden levels 1 to 28 |
 
 ## Ten things worth remembering
 
