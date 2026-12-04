@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9. Browser compatibility</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="supports.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>9. Browser compatibility</h1>
+  <p>Not every browser supports every CSS feature on the day it appears. <code>@supports</code> lets a stylesheet ask the browser first, and only use a feature where it exists.</p>
+
+  <h2>Asking the browser</h2>
+  <div class="demo">
+    <p class="check grid-check">display: grid</p>
+    <p class="check has-check">the :has() selector</p>
+    <p class="check nesting-check">CSS nesting</p>
+    <p class="check wrap-check">text-wrap: balance</p>
+    <p class="check fake-check">display: braai (not a real value)</p>
+  </div>
+  <p class="note">A green tick is drawn only inside an <code>@supports</code> block that passed. The last line is a made-up value, so it should stay unticked in every browser. If it ever shows a tick, the test itself is broken.</p>
+
+  <h2>Progressive enhancement</h2>
+  <div class="demo">
+    <h3 class="balanced">A long heading that would normally leave one lonely word on its last line when it wraps</h3>
+    <p class="note">The base rule works everywhere. The nicer wrapping is added only where it is supported. Nobody gets a broken page, some people get a better one.</p>
+  </div>
+</main>
+</body>
+</html>

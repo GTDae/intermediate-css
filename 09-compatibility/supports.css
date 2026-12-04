@@ -1,0 +1,24 @@
+.check { margin: 0.3rem 0; }
+.check::before { content: "[ ] "; color: var(--muted); }
+
+@supports (display: grid) {
+  .grid-check::before { content: "[x] "; color: var(--green); }
+}
+@supports selector(:has(a)) {
+  .has-check::before { content: "[x] "; color: var(--green); }
+}
+@supports selector(&) {
+  .nesting-check::before { content: "[x] "; color: var(--green); }
+}
+@supports (text-wrap: balance) {
+  .wrap-check::before { content: "[x] "; color: var(--green); }
+}
+@supports (display: braai) {
+  .fake-check::before { content: "[x] "; color: var(--green); }
+}
+
+/* Base rule first, enhancement second. */
+.balanced { max-width: 28rem; margin-top: 0; }
+@supports (text-wrap: balance) {
+  .balanced { text-wrap: balance; }
+}
