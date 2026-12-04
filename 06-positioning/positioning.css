@@ -1,0 +1,23 @@
+.row { display: flex; gap: 1rem; padding-bottom: 2.5rem; }
+.box { border: 1px solid var(--line); padding: 1rem; background: var(--ink); }
+.relative { position: relative; top: 1rem; left: 1rem; border-color: var(--green); }
+
+/* The parent only needs position: relative to become the anchor. */
+.card { position: relative; padding-top: 2.5rem; }
+.ribbon { position: absolute; top: 0; left: 0; background: var(--green); color: var(--ink); padding: 0.1rem 0.6rem; font-weight: bold; }
+.close { position: absolute; top: 0.5rem; right: 0.5rem; font: inherit; background: none; color: var(--text); border: 1px solid var(--line); width: 2rem; height: 2rem; }
+
+/* Fixed: measured from the window, removed from the flow, ignores scrolling. */
+.fixed-badge { position: fixed; bottom: 1rem; right: 1rem; max-width: 16rem; background: var(--green); color: var(--ink); padding: 0.5rem 0.75rem; font-size: 0.8rem; z-index: 10; }
+
+/* Sticky needs an offset (top) and a scrolling ancestor to stick inside. */
+.scroller { height: 14rem; overflow: auto; padding-top: 0; }
+.stick { position: sticky; top: 0; margin: 0; padding: 0.5rem 0; background: var(--panel); border-bottom: 1px solid var(--green); font-size: 1rem; }
+
+.stack { position: relative; height: 11rem; }
+.layer { position: absolute; width: 12rem; height: 6rem; padding: 0.5rem; border: 1px solid var(--green); }
+.one   { top: 1rem; left: 1rem; z-index: 1; background: #0b2a1b; }
+.two   { top: 2.5rem; left: 5rem; z-index: 3; background: var(--green); color: var(--ink); }
+.three { top: 4rem; left: 9rem; z-index: 2; background: #14573a; }
+
+.spacer { height: 60vh; margin-top: 3rem; border: 1px dashed var(--line); padding: 1rem; color: var(--muted); }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. Positioning</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="positioning.css">
+</head>
+<body>
+<div class="fixed-badge">position: fixed. I stay in this corner while you scroll.</div>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>6. Positioning</h1>
+  <p>Five values. <code>static</code> is the default and ignores <code>top</code>, <code>right</code>, <code>bottom</code> and <code>left</code>. The other four switch those properties on, each measured from something different.</p>
+
+  <h2>static and relative</h2>
+  <div class="demo row">
+    <div class="box">static</div>
+    <div class="box relative">relative, top 1rem, left 1rem</div>
+    <div class="box">static</div>
+  </div>
+  <p class="note">The relative box is drawn 1rem down and across from where it would have been. Its original space is kept, so the third box has not moved.</p>
+
+  <h2>absolute</h2>
+  <div class="demo card">
+    <span class="ribbon">NEW</span>
+    <button class="close" type="button" aria-label="Close">x</button>
+    <p>This card is <code>position: relative</code> and changes nothing else. That alone makes it the reference point for its absolute children: the ribbon is pinned to its top left corner and the close button to its top right.</p>
+    <p>An absolute element is taken out of the normal flow, so this text does not make room for either of them. Without a positioned ancestor they would be measured from the page instead.</p>
+  </div>
+
+  <h2>sticky</h2>
+  <div class="demo scroller">
+    <h3 class="stick">A. I scroll normally, then stick to the top of this box</h3>
+    <p>Aardvark</p><p>Antelope</p><p>Albatross</p><p>Alpaca</p><p>Anchovy</p>
+    <h3 class="stick">B. Then I push the last heading out</h3>
+    <p>Baboon</p><p>Badger</p><p>Buffalo</p><p>Bushbuck</p><p>Bat-eared fox</p>
+    <h3 class="stick">C. Sticky is relative until it hits its offset, then fixed inside its parent</h3>
+    <p>Caracal</p><p>Cheetah</p><p>Civet</p><p>Crocodile</p><p>Cape cobra</p>
+  </div>
+
+  <h2>z-index</h2>
+  <div class="demo stack">
+    <div class="layer one">z-index 1</div>
+    <div class="layer two">z-index 3, on top</div>
+    <div class="layer three">z-index 2</div>
+  </div>
+  <p class="note"><code>z-index</code> only works on positioned elements. Without it, later elements in the HTML paint over earlier ones.</p>
+  <div class="spacer">Scroll space, so the fixed badge has something to prove.</div>
+</main>
+</body>
+</html>
