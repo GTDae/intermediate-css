@@ -1,0 +1,31 @@
+/* Self-hosted web fonts. font-display: swap shows the fallback font straight
+   away and swaps the real one in when it arrives, so text is never invisible. */
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("fonts/chakra-petch-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("fonts/ibm-plex-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.system {
+  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+.brand-heading { font-family: "Chakra Petch", sans-serif; font-weight: 700; font-size: 2rem; margin: 0; color: var(--green); }
+.brand-body { font-family: "IBM Plex Mono", monospace; }
+
+/* offset-x, offset-y, blur, colour */
+.shadow { font-size: 2rem; text-shadow: 3px 3px 0 #0f7a41, 0 0 18px rgb(61 255 143 / 0.6); }
+.spaced { letter-spacing: 0.25em; }
+.tight { line-height: 1.1; max-width: 30rem; }
+.loose { line-height: 1.8; max-width: 30rem; }
+.upper { text-transform: uppercase; }
+.ellipsis { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 30rem; }

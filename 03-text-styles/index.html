@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. More text styles</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="text.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>3. More text styles</h1>
+
+  <h2>The system font stack</h2>
+  <p class="demo system">This paragraph asks for <code>system-ui</code> first, then a list of named fonts. Each operating system shows its own interface font, so nothing is downloaded.</p>
+
+  <h2>Web fonts with @font-face</h2>
+  <div class="demo">
+    <p class="brand-heading">Chakra Petch 700, self-hosted</p>
+    <p class="brand-body">IBM Plex Mono 400, self-hosted. Both files sit in <code>fonts/</code> as woff2 and are declared with <code>@font-face</code>. No request leaves this repo.</p>
+  </div>
+  <p class="note">The other way is a <code>link</code> to Google Fonts in the head. Less work, but every visitor's browser then calls Google, which is a privacy question in some countries, and the page depends on a third party being up.</p>
+
+  <h2>Text properties from the lesson</h2>
+  <div class="demo">
+    <p class="shadow">text-shadow</p>
+    <p class="spaced">letter-spacing 0.25em</p>
+    <p class="tight">line-height 1.1. Lines sit close together, which suits a heading and tires the eye in a long paragraph. This sentence only exists to wrap onto a second line.</p>
+    <p class="loose">line-height 1.8. More air between the lines. Body text reads best somewhere from 1.5 to 2. This sentence only exists to wrap onto a second line.</p>
+    <p class="upper">text-transform uppercase, the html is in lowercase</p>
+    <p class="ellipsis">white-space nowrap, overflow hidden and text-overflow ellipsis together cut a long line off with three dots instead of letting it spill out of its box.</p>
+  </div>
+
+  <h2>MDN web fonts exercise</h2>
+  <p><a href="mdn-web-fonts/web-font-start.html">mdn-web-fonts/web-font-start.html</a> is MDN's starter page with two downloaded fonts wired in.</p>
+</main>
+</body>
+</html>
