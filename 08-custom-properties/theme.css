@@ -1,0 +1,73 @@
+/* Dark is the default. Every colour is declared once, here. */
+:root {
+  --bg: #060a0c;
+  --surface: #0d1517;
+  --line: #1d2b2f;
+  --text: #d7e3e0;
+  --muted: #8aa39d;
+  --accent: #3dff8f;
+  --on-accent: #060a0c;
+  --space: 1.25rem;
+}
+
+/* The light values. Used in two places below, so they are written as a
+   second set of variables and only pointed at, never repeated. */
+:root {
+  --light-bg: #f4f7f5;
+  --light-surface: #ffffff;
+  --light-line: #c9d6d1;
+  --light-text: #0d1517;
+  --light-muted: #50645e;
+  --light-accent: #0a7a3d;
+  --light-on-accent: #ffffff;
+}
+
+/* 1. The reader picked Light with the button. */
+:root[data-theme="light"] {
+  --bg: var(--light-bg);
+  --surface: var(--light-surface);
+  --line: var(--light-line);
+  --text: var(--light-text);
+  --muted: var(--light-muted);
+  --accent: var(--light-accent);
+  --on-accent: var(--light-on-accent);
+}
+
+/* 2. The reader picked "follow my system" and the system is set to light. */
+@media (prefers-color-scheme: light) {
+  :root[data-theme="auto"] {
+    --bg: var(--light-bg);
+    --surface: var(--light-surface);
+    --line: var(--light-line);
+    --text: var(--light-text);
+    --muted: var(--light-muted);
+    --accent: var(--light-accent);
+    --on-accent: var(--light-on-accent);
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  line-height: 1.6;
+  transition: background-color 0.2s, color 0.2s;
+}
+main { max-width: 60rem; margin: 0 auto; }
+h1, h2, a { color: var(--accent); }
+h2 { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+code { background: var(--surface); border: 1px solid var(--line); padding: 0.1em 0.35em; }
+.back { display: inline-block; margin-bottom: 1rem; }
+.muted { color: var(--muted); }
+.panel { background: var(--surface); border: 1px solid var(--line); padding: var(--space); }
+.buttons { display: flex; gap: calc(var(--space) / 2); flex-wrap: wrap; }
+button { font: inherit; padding: 0.5em 1em; background: none; color: var(--accent); border: 1px solid var(--accent); cursor: pointer; }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+
+.accented { border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+.local { --accent: #4ea8ff; border: 1px dashed var(--line); padding: 0 var(--space); }
+
+.fallback { border: var(--not-declared, 4px) solid var(--accent); padding: 0.75rem; margin: 0; }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8. Custom properties</title>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>8. Custom properties</h1>
+  <p>A custom property is a CSS variable. Declare it with two dashes, read it with <code>var()</code>. Change the declaration once and every rule that reads it follows.</p>
+
+  <h2>A theme switch</h2>
+  <div class="panel">
+    <p>Current theme: <strong id="current">dark</strong></p>
+    <div class="buttons">
+      <button type="button" data-theme="dark">Dark</button>
+      <button type="button" data-theme="light">Light</button>
+      <button type="button" data-theme="auto">Follow my system</button>
+    </div>
+    <p class="muted">No colour in this page's rules is written as a colour. Every rule reads a variable, and the buttons only change one attribute on the <code>html</code> element.</p>
+  </div>
+
+  <h2>Scope and inheritance</h2>
+  <div class="panel">
+    <p class="accented">This paragraph reads <code>--accent</code> from <code>:root</code>.</p>
+    <div class="local">
+      <p class="accented">This one sits inside a box that redeclares <code>--accent</code>. Same rule, different value, because a custom property is inherited from the nearest ancestor that sets it.</p>
+    </div>
+  </div>
+
+  <h2>Fallbacks</h2>
+  <div class="panel">
+    <p class="fallback">This border reads <code>var(--not-declared, 4px)</code>. The variable does not exist, so the value after the comma is used.</p>
+  </div>
+</main>
+</body>
+</html>
