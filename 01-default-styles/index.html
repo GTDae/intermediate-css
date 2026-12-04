@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Default styles</title>
+  <link rel="stylesheet" href="../base.css">
+  <style>
+    .pair { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .pair figure { flex: 1 1 22rem; margin: 0; }
+    iframe { width: 100%; height: 34rem; border: 1px solid var(--line); background: white; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>1. Default styles</h1>
+  <p>Every browser ships a stylesheet of its own, the user-agent stylesheet. It is why an unstyled <code>h1</code> is big and bold and a link is blue. A CSS reset is a small stylesheet that removes or evens out those defaults so every project starts from the same place.</p>
+  <div class="pair">
+    <figure>
+      <figcaption>No CSS at all</figcaption>
+      <iframe src="bare.html" title="Page with browser defaults only"></iframe>
+    </figure>
+    <figure>
+      <figcaption>Same markup plus <code>reset.css</code></figcaption>
+      <iframe src="reset.html" title="Page with the reset applied"></iframe>
+    </figure>
+  </div>
+  <h2>What changed, and what did not</h2>
+  <ul>
+    <li>The 8px margin round the body and the gaps round headings, paragraphs and the list are gone.</li>
+    <li>The input and the button now use the page font. By default they ignore it.</li>
+    <li>The image is a block, so the baseline gap under it is gone.</li>
+    <li>Headings are still big and bold, and the link is still blue. This reset leaves those alone on purpose. A harsher reset, like Eric Meyer's, flattens them too.</li>
+  </ul>
+  <p class="note">Open <code>reset.css</code> to read the reason beside each rule.</p>
+</main>
+</body>
+</html>

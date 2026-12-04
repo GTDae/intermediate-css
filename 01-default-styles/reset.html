@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Default styles: the same page with a reset</title>
+  <link rel="stylesheet" href="reset.css">
+</head>
+<body>
+  <h1>Potjiekos night</h1>
+  <p>The same markup with only <code>reset.css</code> linked. Margins are gone, form controls inherit the page font, the image is a block. What is left still comes from the <a href="https://example.com">user-agent stylesheet</a>.</p>
+  <h2>What to bring</h2>
+  <ul>
+    <li>Lamb knuckles</li>
+    <li>Baby potatoes</li>
+    <li>Patience</li>
+  </ul>
+  <blockquote>A potjie is never stirred.</blockquote>
+  <form>
+    <label for="name">Name</label>
+    <input id="name" type="text" value="Typed text uses its own font">
+    <button type="button">A default button</button>
+  </form>
+  <img src="placeholder.svg" alt="A green placeholder block" width="200" height="80">
+  <p>The image above sits on the text baseline, which leaves a few pixels of space under it.</p>
+</body>
+</html>

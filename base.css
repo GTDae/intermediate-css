@@ -1,0 +1,26 @@
+/* Shared look for every lesson page. GTHD colours, no Flare Amber. */
+:root {
+  --ink: #060a0c;
+  --panel: #0d1517;
+  --line: #1d2b2f;
+  --text: #d7e3e0;
+  --muted: #8aa39d;
+  --green: #3dff8f;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+  background: var(--ink);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  line-height: 1.6;
+}
+main { max-width: 60rem; margin: 0 auto; }
+h1, h2, h3 { color: var(--green); line-height: 1.2; }
+h2 { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+a { color: var(--green); }
+code { background: var(--panel); padding: 0.1em 0.35em; border: 1px solid var(--line); }
+.note { color: var(--muted); }
+.demo { background: var(--panel); border: 1px solid var(--line); padding: 1.25rem; margin: 1rem 0; }
+.back { display: inline-block; margin-bottom: 1rem; }

@@ -1,0 +1,44 @@
+/* Josh Comeau's custom CSS reset, the one the lesson assigns, with my own
+   one-line reason next to every rule. A reset is opinionated: these are
+   his opinions, and I only keep a rule when I can say why it is there. */
+
+/* 1. Width and height include padding and border. The box model the way people think. */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margins. The browser's 8px body margin and heading margins go. */
+* {
+  margin: 0;
+}
+
+/* 3. Readable line height, and smoother text on macOS. */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Media behaves like a block, so no baseline gap under images,
+      and never wider than its container. */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Form controls do NOT inherit the page font by default. Make them. */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 6. Long words break before they overflow their box. */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 7. Nicer line breaks: no single orphan word in paragraphs, balanced headings. */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
