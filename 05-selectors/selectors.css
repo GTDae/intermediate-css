@@ -1,0 +1,32 @@
+/* Combinators */
+.combos > p { border-left: 3px solid var(--line); padding-left: 0.75rem; }  /* direct children only */
+.combos h3 + p { color: var(--green); }                                     /* the very next sibling */
+.combos h3 ~ p { border-left-color: var(--green); }                         /* every later sibling */
+
+/* Structural pseudo-classes: one colon, they describe position */
+.structure { padding-left: 3rem; }
+.structure li:nth-child(even) { background: rgb(61 255 143 / 0.08); }
+.structure li:first-child,
+.structure li:last-child { color: var(--green); }
+
+/* State pseudo-classes: one colon, they describe what the user is doing */
+.states { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; }
+.states a:hover, .states a:focus { background: var(--green); color: var(--ink); }
+.states input[type="text"] { font: inherit; background: var(--ink); color: var(--text); border: 1px solid var(--line); padding: 0.4em; }
+.states input[type="text"]:focus { outline: 2px solid var(--green); }
+.states label:has(:checked) { color: var(--green); text-decoration: line-through; }
+
+/* Pseudo-elements: two colons, they style a part of an element that has no tag of its own */
+.pseudo .lead::first-letter { font-size: 3rem; color: var(--green); float: left; line-height: 1; padding-right: 0.3rem; }
+.pseudo .lead::first-line { color: var(--green); }
+.pseudo ::selection { background: var(--green); color: var(--ink); }
+.pseudo li::marker { color: var(--green); content: "> "; }
+.pseudo .tagged::before { content: "NOTE "; color: var(--ink); background: var(--green); padding: 0 0.4em; margin-right: 0.5em; }
+.pseudo .tagged::after { content: " \2192"; color: var(--green); }
+
+/* Attribute selectors */
+.attrs a { display: block; padding: 0.4rem 0.6rem; margin: 0.4rem 0; border-left: 4px solid var(--line); }
+.attrs [href^="https"] { border-left-color: var(--green); }
+.attrs [href$=".pdf"] { border-left-style: dashed; border-left-color: var(--green); }
+.attrs [href*="contact"] { background: rgb(61 255 143 / 0.08); }
+.attrs [title] { text-decoration-style: wavy; }

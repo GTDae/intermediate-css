@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Advanced selectors</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="selectors.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>5. Advanced selectors</h1>
+  <p>None of the demo markup below has a class on the items being styled. Every colour comes from a selector that describes where the element sits or what state it is in.</p>
+
+  <h2>Combinators</h2>
+  <div class="demo combos">
+    <p>Intro paragraph, a direct child of the box.</p>
+    <h3>A heading</h3>
+    <p>First paragraph after the heading. <code>h3 + p</code> hits only this one.</p>
+    <p>Second paragraph after the heading. <code>h3 ~ p</code> hits this one too.</p>
+    <div><p>A paragraph one level deeper. <code>.combos &gt; p</code> skips it, it is a grandchild.</p></div>
+  </div>
+
+  <h2>Structural pseudo-classes</h2>
+  <ol class="demo structure">
+    <li>first-child</li><li>second</li><li>third</li><li>fourth</li><li>fifth</li><li>last-child</li>
+  </ol>
+  <p class="note">Green text: <code>:first-child</code> and <code>:last-child</code>. Tinted rows: <code>:nth-child(even)</code>.</p>
+
+  <h2>State pseudo-classes</h2>
+  <div class="demo states">
+    <a href="#top">Hover or tab to me</a>
+    <label>Tick me <input type="checkbox"></label>
+    <input type="text" placeholder="Click in here" aria-label="Focus demo">
+  </div>
+  <p class="note"><code>:hover</code>, <code>:focus</code>, <code>:checked</code>, plus <code>:has()</code> on the label, which styles a parent by what it contains.</p>
+
+  <h2>Pseudo-elements</h2>
+  <div class="demo pseudo">
+    <p class="lead">The first letter of this paragraph is styled by <code>::first-letter</code> and its first line by <code>::first-line</code>, however the window wraps it. Resize and the green line follows the wrap. Select some of this text to see <code>::selection</code>.</p>
+    <ul><li>Each bullet here is a <code>::marker</code></li><li>recoloured without touching the text</li></ul>
+    <p class="tagged">This line gets a label from <code>::before</code> and an arrow from <code>::after</code>.</p>
+  </div>
+
+  <h2>Attribute selectors</h2>
+  <div class="demo attrs">
+    <a href="https://www.theodinproject.com">Starts with https (<code>[href^="https"]</code>)</a>
+    <a href="notes.pdf">Ends with .pdf (<code>[href".pdf"]</code>)</a>
+    <a href="/about/contact-us">Contains "contact" (<code>[href*="contact"]</code>)</a>
+    <a href="#top" title="I have a title">Has a title attribute (<code>[title]</code>)</a>
+  </div>
+
+  <h2>Assignment work</h2>
+  <ul>
+    <li><a href="css-diner.md">css-diner.md</a>: all 32 CSS Diner levels with a note on each.</li>
+    <li>MDN selectors tasks: <a href="mdn-tasks/selectors1.html">1</a>, <a href="mdn-tasks/selectors2.html">2</a>, <a href="mdn-tasks/selectors3.html">3</a>, <a href="mdn-tasks/selectors4.html">4</a>, <a href="mdn-tasks/selectors5.html">5</a>.</li>
+  </ul>
+</main>
+</body>
+</html>
