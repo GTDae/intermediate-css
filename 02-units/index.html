@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. CSS units</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="units.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>2. CSS units</h1>
+  <p>Absolute units are the same everywhere. The only one worth using on a screen is <code>px</code>. Relative units are measured against something else: <code>em</code> against the element's own font size, <code>rem</code> against the root font size, <code>vh</code> and <code>vw</code> against the window.</p>
+
+  <h2>rem stays put, em compounds</h2>
+  <div class="demo">
+    <div class="nest rem">1.2rem
+      <div class="nest rem">1.2rem
+        <div class="nest rem">1.2rem, still the same size</div>
+      </div>
+    </div>
+    <div class="nest em">1.2em
+      <div class="nest em">1.2em of the parent
+        <div class="nest em">1.2em of that. Each level grows.</div>
+      </div>
+    </div>
+  </div>
+  <p class="note">Rule of thumb from the lesson: <code>rem</code> by default, <code>em</code> only when something should scale with its own text, <code>px</code> for things that should never scale, like a 1px border.</p>
+
+  <h2>em where it helps: padding that follows the text</h2>
+  <div class="demo">
+    <button class="btn small">Small</button>
+    <button class="btn">Normal</button>
+    <button class="btn large">Large</button>
+    <p class="note">One rule, <code>padding: 0.5em 1em</code>. Change only the font size and the padding keeps its proportion.</p>
+  </div>
+
+  <h2>px ignores the reader, rem respects them</h2>
+  <div class="demo">
+    <p class="fixed">This paragraph is <code>font-size: 16px</code>. It stays 16px even when the reader sets a bigger default font in their browser.</p>
+    <p class="scaled">This one is <code>font-size: 1rem</code>. It follows the browser setting. That is the accessibility reason to prefer rem for text.</p>
+  </div>
+
+  <h2>Viewport units</h2>
+  <div class="demo">
+    <div class="vw-bar">50vw: always half the window's width</div>
+    <div class="vh-box">30vh: always 30% of the window's height</div>
+    <p class="vw-text">Text sized with <code>4vw</code> grows and shrinks as you resize the window.</p>
+  </div>
+</main>
+</body>
+</html>

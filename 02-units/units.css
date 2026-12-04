@@ -1,0 +1,20 @@
+.nest { border: 1px solid var(--line); padding: 0.4rem 0.75rem; margin-top: 0.5rem; }
+.nest.rem { font-size: 1.2rem; }  /* always 1.2 x the root (html) font size */
+.nest.em  { font-size: 1.2em; }   /* 1.2 x whatever the parent ended up as */
+
+.btn {
+  font: inherit;
+  padding: 0.5em 1em;             /* em: relative to this button's own font size */
+  border: 1px solid var(--green); /* px: a hairline should stay a hairline */
+  background: none;
+  color: var(--green);
+}
+.btn.small { font-size: 0.75rem; }
+.btn.large { font-size: 1.75rem; }
+
+.fixed  { font-size: 16px; }
+.scaled { font-size: 1rem; }
+
+.vw-bar { width: 50vw; max-width: 100%; background: var(--green); color: var(--ink); padding: 0.5rem; }
+.vh-box { height: 30vh; margin-top: 1rem; border: 1px dashed var(--green); padding: 0.5rem; }
+.vw-text { font-size: 4vw; margin-bottom: 0; }
