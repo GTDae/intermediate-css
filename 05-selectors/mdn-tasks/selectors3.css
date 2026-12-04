@@ -17,3 +17,33 @@ th {
 }
 
 /* Add styles here */
+
+/* Link states, in the order that keeps them from overriding each other. */
+a:link {
+  color: orange;
+}
+
+a:visited {
+  color: green;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* The child combinator matters here. Without it, ":first-child" would also
+   match the link inside the paragraph and the first cell of every table row,
+   and each of those would be 150% of an already enlarged parent. */
+.container > :first-child {
+  font-size: 150%;
+}
+
+.container > :first-child::first-line {
+  color: red;
+}
+
+/* Even rows. The header is row 1, so the stripes start on the first fruit. */
+tr:nth-child(even) {
+  background-color: #333333;
+  color: white;
+}

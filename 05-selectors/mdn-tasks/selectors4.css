@@ -3,3 +3,14 @@ body {
 }
 
 /* Add styles here */
+
+/* Next-sibling: only the paragraph straight after an h2. */
+h2 + p {
+  color: red;
+}
+
+/* Child: the three top-level items, not 2.1 and 2.2 inside the nested list. */
+.list > li {
+  list-style: none;
+  border-bottom: 1px solid gray;
+}
