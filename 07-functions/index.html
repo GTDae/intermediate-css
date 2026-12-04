@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. CSS functions</title>
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="functions.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../index.html">&larr; All lessons</a>
+  <h1>7. CSS functions</h1>
+  <p>A CSS function is a value with brackets: <code>rgb()</code>, <code>url()</code>, <code>var()</code>. Unlike JavaScript you cannot write your own, you use the ones the language gives you. Four of them do maths. Resize the window to see each one work.</p>
+
+  <h2>calc()</h2>
+  <div class="demo"><div class="bar calc">width: calc(100% - 6rem)</div></div>
+  <p class="note">The one thing only <code>calc()</code> can do: mix units. A percentage minus a fixed amount cannot be worked out by hand, because the percentage changes with the window.</p>
+
+  <h2>min()</h2>
+  <div class="demo"><div class="bar min">width: min(30rem, 100%)</div></div>
+  <p class="note">Picks the smaller value. Reads as "30rem, but never wider than the container". <code>min()</code> sets a <em>maximum</em>, which is the confusing part.</p>
+
+  <h2>max()</h2>
+  <div class="demo"><div class="bar max">width: max(50%, 16rem)</div></div>
+  <p class="note">Picks the larger value. "Half the container, but never narrower than 16rem". <code>max()</code> sets a <em>minimum</em>.</p>
+
+  <h2>clamp()</h2>
+  <div class="demo"><p class="fluid">font-size: clamp(1rem, 0.5rem + 3vw, 2.5rem)</p></div>
+  <p class="note">Smallest, ideal, largest. The middle value follows the window and the outer two fence it in. The <code>rem</code> part of the middle value keeps the text responding to the reader's own font size setting, which pure <code>vw</code> does not.</p>
+</main>
+</body>
+</html>
