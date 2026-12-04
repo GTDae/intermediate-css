@@ -1,0 +1,30 @@
+.cards { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.card { flex: 1 1 17rem; padding: 1.25rem; background: var(--panel); min-height: 12rem; }
+.card h3 { margin-top: 0; }
+
+/* background: image layers first (top layer first), colour last */
+.bg {
+  background:
+    repeating-linear-gradient(45deg, rgb(61 255 143 / 0.08) 0 10px, transparent 10px 20px),
+    #0d1517;
+}
+
+.border {
+  border-top: 3px dashed var(--green);
+  border-left: 6px solid var(--green);
+}
+
+/* top-left, top-right, bottom-right, bottom-left */
+.radius { border: 1px solid var(--green); border-radius: 2rem 0 2rem 0; }
+.dot { display: block; width: 2.5rem; height: 2.5rem; background: var(--green); border-radius: 50%; }
+
+.shadow {
+  box-shadow:
+    0 0 0 1px var(--line),
+    8px 8px 0 0 #0f7a41,
+    inset 0 0 24px rgb(61 255 143 / 0.12);
+}
+
+.overflow { height: 9rem; min-height: 0; overflow: auto; border: 1px solid var(--line); }
+
+.opacity { border: 1px solid var(--green); opacity: 0.45; }
