@@ -27,3 +27,32 @@ p {
   line-height: 1.6;
   word-spacing: 0.6rem;
 }
+/* Web fonts. Two fonts from MDN's own example, served from the fonts folder.
+   woff2 only: every current browser reads it, so the long list of older
+   formats that Font Squirrel generates is not needed any more. */
+
+@font-face {
+  font-family: "ciclefina";
+  src: url("fonts/cicle_fina-webfont.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "zantrokeregular";
+  src: url("fonts/zantroke-webfont.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Headings in the display font, body text in the reading font,
+   each with a generic fallback in case the file fails to load. */
+
+h1,
+h2 {
+  font-family: "zantrokeregular", serif;
+}
+
+p {
+  font-family: "ciclefina", sans-serif;
+}
